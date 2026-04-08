@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "_LjNuZ_JxAuwKeEi0ap01"
+uri = "file://artifacts/sustainable-home/src/assets/images/hero.png"
+type = "image"
+title = "Sustainable home interior with linen"
+
+[[generated]]
+id = "xOxatLFZSIL5GCXi_i0V4"
+uri = "file://artifacts/sustainable-home/src/assets/images/product-linen.png"
+type = "image"
+title = "Natural linen bed sheets"
+
+[[generated]]
+id = "NLQjqHiRzchwUYur1bTjq"
+uri = "file://artifacts/sustainable-home/src/assets/images/product-ceramic.png"
+type = "image"
+title = "Handmade ceramic coffee mug"
+
+[[generated]]
+id = "O2SAEAsbvaDH-shIny2r6"
+uri = "file://artifacts/sustainable-home/src/assets/images/product-towels.png"
+type = "image"
+title = "Organic cotton bath towels"
+
+[[generated]]
+id = "6gy1QJz9jGjoEhMR4I3xZ"
+uri = "file://artifacts/sustainable-home/src/assets/images/cat-home.png"
+type = "image"
+title = "Home and living category"
+
+[[generated]]
+id = "vrBiOLhQ6j0aWwGcL6VQq"
+uri = "file://artifacts/sustainable-home/src/assets/images/cat-kitchen.png"
+type = "image"
+title = "Kitchen and dining category"
+
+[[generated]]
+id = "iuKw_ziE9293AibnR--uf"
+uri = "file://artifacts/sustainable-home/src/assets/images/cat-bath.png"
+type = "image"
+title = "Bath and body category"
